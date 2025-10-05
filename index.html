@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yajas_Portfolio</title>
+
+  <style>
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      background-color: #121212;
+      color: #E0E0E0;
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    a {
+      color: #1E90FF;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      color: #FFB74D;
+    }
+
+    h1,
+    h2,
+    h3 {
+      margin: 0;
+      color: #E0E0E0;
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    ul {
+      text-align: left;
+      color: #FFB74D;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      background-color: #121212;
+      padding: 25px 10%;
+      border-bottom: 1px solid #333;
+    }
+
+    .logo {
+      font-size: 50px;
+      font-weight: 900;
+      color: #E0E0E0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    nav a {
+      margin-left: 25px;
+      font-size: 25px;
+      color: #1E90FF;
+      font-weight: 800;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .base {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      padding: 10px 10%;
+      flex-wrap: wrap;
+    }
+
+    .base img {
+      margin-top: 100px;
+      width: 250px;
+      height: 280px;
+      border-radius: 30px;
+      display: block;
+    }
+
+    .base-text {
+      max-width: 1000px;
+      flex: 1;
+      display: flex;
+      justify-content: space-between;
+      color: #AAAAAA;
+    }
+
+    .right {
+      margin-right: 200px;
+    }
+
+    .base-text h1 {
+      font-size: 65px;
+      margin-top: 40px;
+      margin-bottom: 10px;
+    }
+
+    .base-text h1 span {
+      color: #FFB74D;
+    }
+
+    .base-text p {
+      color: #CCCCCC;
+      line-height: 1.6;
+      margin: 0 0 25px 0;
+      font-size: 16px;
+    }
+
+    .Socials span {
+      display: inline-block;
+      background-color: #1A1A1A;
+      color: #1E90FF;
+      font-size: 13px;
+      padding: 8px 14px;
+      border: 2px solid #1E90FF;
+      border-radius: 20px;
+      margin-right: 15px;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+
+    .Socials span:hover {
+      color: #121212;
+      transform: translateY(-3px);
+    }
+
+    .Know-me {
+      background-color: #151515;
+      text-align: center;
+    }
+
+    .Know-me h2 {
+      color: #FFB74D;
+      margin-bottom: 20px;
+      font-size: 32px;
+    }
+
+    .Know-me p {
+      margin: 0;
+      color: #AAAAAA;
+      line-height: 1.8;
+      text-align: center;
+    }
+
+    .projects {
+      text-align: center;
+    }
+
+    .projects h2 {
+      color: #FFB74D;
+      margin-bottom: 40px;
+      font-size: 32px;
+    }
+
+    .project-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+    }
+
+    .project {
+      background-color: #1E1E1E;
+      border-radius: 15px;
+      width: 300px;
+      text-align: left;
+      padding: 20px;
+    }
+
+    .project:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 20px rgba(255, 183, 77, 0.3);
+    }
+
+    .project img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .project h3 {
+      color: #E0E0E0;
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+
+    .project p {
+      color: #AAAAAA;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .socials {
+      background-color: #1A1A1A;
+      padding: 60px 10%;
+      text-align: center;
+      border-radius: 15px;
+    }
+
+    .socials h2 {
+      color: #1E90FF;
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .socials span {
+      display: inline-block;
+      background-color: transparent;
+      color: #1E90FF;
+      font-size: 14px;
+      padding: 8px 14px;
+      border: 1px solid #1E90FF;
+      border-radius: 25px;
+      margin: 5px;
+      transition: 0.4s;
+    }
+
+    .socials span:hover {
+      background-color: #FFB74D;
+      color: #121212;
+      transform: translateY(-3px);
+    }
+
+    footer {
+      background-color: #111;
+      text-align: center;
+      padding: 25px 10%;
+      color: #777;
+      font-size: 13px;
+      border-top: 1px solid #333;
+    }
+
+    footer a {
+      color: #FFB74D;
+    }
+
+    @media (max-width: 850px) {
+      header {
+        flex-direction: column;
+        padding: 15px 5%;
+      }
+
+      nav a {
+        margin: 10px 15px 0 0;
+        font-size: 18px;
+      }
+
+      .logo {
+        font-size: 40px;
+        margin-bottom: 10px;
+      }
+
+      .base {
+        flex-direction: column;
+        padding: 10px 5%;
+      }
+
+      .base img {
+        margin: 20px auto 30px auto;
+        width: 200px;
+        height: 220px;
+      }
+
+      .base-text {
+        flex-direction: column;
+        color: #AAAAAA;
+      }
+
+      .base-text h1 {
+        font-size: 36px;
+        margin-top: 20px;
+        margin-bottom: 15px;
+      }
+
+      .base-text p {
+        font-size: 14px;
+      }
+
+      .project-list {
+        flex-direction: column;
+        gap: 25px;
+        padding: 0 10px;
+      }
+
+      .project {
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+      }
+
+      .socials {
+        padding: 40px 5%;
+      }
+
+      .socials h2 {
+        font-size: 24px;
+      }
+
+      .Socials span {
+        font-size: 12px;
+        padding: 6px 10px;
+      }
+
+      footer {
+        padding: 15px 5%;
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <a href="#base" class="logo">MY PORTFOLIO!</a>
+    <nav>
+      <a href="#base">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#Know-me">About</a>
+      <a href="#socials">Socials</a>
+    </nav>
+  </header>
+
+  <section class="base" id="base">
+    <div class="base-text">
+      <div class="right">
+        <img src="finalpic.png" alt="My-Photo" />
+      </div>
+      <div class="left">
+        <div class="info">
+          <h1>Hello Everyone</h1>
+          <p>I am <b>Yajas Pahuja</b>, a passionate coder and computer science enthusiast who loves building
+            innovative projects and solving real-world problems through code. Always curious, always learning.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <h2>Featured Projects</h2>
+    <div class="project-list">
+
+      <div class="project">
+        <img src="rc.png" alt="Color Changer" height="250px">
+        <h3>Color Changer</h3>
+        <p>A fun interactive project where you can change the color of the box by clicking a button. Built with HTML,
+          CSS, and JS.</p>
+        <a href="colorchanger.html" target="_blank">View Project</a>
+      </div>
+
+      <div class="project">
+        <img src="todo.png" alt="To-Do List Project" height="250px" />
+        <h3>To-Do List App</h3>
+        <p>An interactive to-do list app where users can add, delete, and mark tasks as completed. Built with HTML, CSS,
+          and JavaScript.</p>
+        <a href="todo.html" target="_blank">View Project</a>
+      </div>
+
+      <div class="project">
+        <img src="download.jpg" alt="Portfolio Project" height="250px" />
+        <h3>Portfolio</h3>
+        <p>Developed a clean, responsive layout for a creative portfolio website with consistent color theme and smooth
+          animations.</p>
+        <a href="#" target="_blank">View Project</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="Know-me" id="Know-me">
+    <h2>Know Me</h2>
+    <p>Hello everyone. I'm currently a 1st year student at Scaler School Of Technology. I'm a curious mind driven by
+      code and creativity. I enjoy experimenting with new tech, building projects that challenge my logic and constantly
+      improving my skills in AI/ML, competitive programming and web development.
+      Coding isn’t just a hobby for me — it’s a way of thinking, learning, and pushing boundaries. I’m driven by
+      curiosity and fueled by the endless possibilities technology offers.</p>
+    <p>Here are my hobbies:-</p>
+    <ul>
+      <li>Playing Chess</li>
+      <li>Playing Cricket</li>
+      <li>Watching Movies</li>
+      <li>Table Tennis</li>
+      <li>Reading Books</li>
+      <li>Learning C++ and Java</li>
+      <li>Travelling with Friends</li>
+    </ul>
+  </section>
+
+  <section class="socials" id="socials">
+    <h2>Connect with me here</h2>
+    <p>Let's connect and share our interesting ideas! Here are my details:</p>
+    <div>
+      <p>Contact me:
+        <a href="https://mail.google.com/mail/?view=cm&to=yajaspahuja41@gmail.com" target="_blank">
+          Email Me
+        </a>
+      </p>
+
+      <p style="color: #FFB74D; font-size: 40px;">Follow me here-</p>
+      <div class="Socials">
+
+        <div>
+          Contact me:
+            <span><a href="https://mail.google.com/mail/?view=cm&to=yajaspahuja41@gmail.com" target="_blank">
+              Email Me
+            </a>
+            </span>
+         
+        </div><span><a href="https://github.com/yajas360/yajas" target="_blank">GitHub</a></span>
+        <span><a href="https://www.linkedin.com/in/yajas-pahuja-4a5a67252/" target="_blank">LinkedIn</a></span>
+        <span><a href="https://www.codechef.com/users/tiding_boss_90" target="_blank">CodeChef</a></span>
+      </div>
+  </section>
+
+  <footer>
+    || 10/01/2025 @Yajas_Pahuja || <a href="#base">Back to top</a>
+  </footer>
+
+</body>
+
+</html>

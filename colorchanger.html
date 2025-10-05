@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Color Changer</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #121212;
+      color: #E0E0E0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+    }
+
+    h1 {
+      color: #FFB74D;
+      margin-bottom: 30px;
+    }
+
+    .color-box {
+      width: 200px;
+      height: 200px;
+      background-color: #1E90FF;
+      margin-bottom: 20px;
+      border-radius: 20px;
+      transition: background-color 0.3s;
+    }
+
+    button {
+      background-color: #1E90FF;
+      color: #fff;
+      border: none;
+      padding: 12px 25px;
+      font-size: 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #FFB74D;
+      color: #121212;
+      transform: translateY(-3px);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Random_Color</h1>
+  <div class="color-box" id="colorBox"></div>
+  <button onclick="changeColor()">Change Color</button>
+
+  <script>
+    const colors = ['#FF5733', '#33FF57', '#3357FF', '#FF33A8', '#FFB74D', '#9C27B0'];
+    const box = document.getElementById('colorBox');
+
+    function changeColor() {
+      const randomIndex = Math.floor(Math.random() * colors.length);
+      box.style.backgroundColor = colors[randomIndex];
+    }
+  </script>
+
+</body>
+</html>
